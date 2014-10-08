@@ -1,3 +1,3 @@
-A plz-cms component for all administrative tasks including: user CRUD actions, mailing, roles (restricting/allowing access to users based on roles and a given route), validating required fields on insert, and more.
+**admin** contains functionality for all administrative tasks including: user CRUD actions, mailing, roles (restricting/allowing access to users based on roles and a given route), validating required fields on insert, and more.
  
 more coming soon...

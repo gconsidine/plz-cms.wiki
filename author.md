@@ -1,3 +1,3 @@
-*author* contains general CMS functionality including: article creation, commenting, archiving, subscribing, publishing options (hold for review, release on this date, etc.), photo upload, markdown parser (also supporting additional syntax to provide rich snippets where specified)
+**author** contains general CMS functionality including: article creation, commenting, archiving, subscribing, publishing options (hold for review, release on this date, etc.), photo upload, markdown parser (also supporting additional syntax to provide rich snippets where specified)
 
 More coming soon...

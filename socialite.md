@@ -1,0 +1,3 @@
+Contains functionality to share posts across various popular social networking sites, and "like" content.  Including support for Google+, Facebook, and Twitter.
+
+Coming soon...

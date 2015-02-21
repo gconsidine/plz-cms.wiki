@@ -1,5 +1,3 @@
-## Core
-
 Overview ...
 
 ### API

@@ -24,6 +24,10 @@ Creates and stores a user in the database specified in the configuration.  [Requ
 function (error, result) { //implementation }
 ```
 
+`error <boolean>`: Indicates success or failure of the operation
+
+`result <object>`: A standardized client-side-ready object [result](add later)
+
 --
 
 ##### plz.get.user

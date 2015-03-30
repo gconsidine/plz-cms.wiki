@@ -4,6 +4,11 @@ The complete table of contents for **admin**'s API is listed below.  Alternative
 
 ### API documentation
 
+* [plz.create.user](plz.create.user(options, callback)
+* [plz.read.user](plz.read.user(options, callback)
+* [plz.edit.user](plz.edit.user(options, callback)
+* [plz.remove.user](plz.remove.user(options, callback)
+
 --
 
 #### plz.create.user(options, callback)
@@ -26,23 +31,99 @@ function (error, result) { //implementation }
 
 `error <boolean>`: Indicates success or failure of the operation
 
-`result <object>`: A standardized client-side-ready object [result](add later)
+`result <object>`: A standardized client-side-ready object [result: status](add later)
 
 --
 
-##### plz.get.user
-##### plz.edit.user
-##### plz.remove.user
-##### plz.login.user
-##### plz.allow.user
-##### plz.restrict.user
-##### plz.prep.reset
-##### plz.send.reset
-##### plz.authorize.reset
-##### plz.complete.reset
-##### plz.send.activation
-##### plz.authorize.activation
-##### plz.complete.activation
+#### plz.get.user(options, callback)
+
+Gets users (or user) matching the criteria options.
+
+**options** `<object>`
+
+```
+// options object can also be empty to fetch the complete user list
+{
+  // Any properties can be included as necessary
+}
+```
+
+**callback** `<function>`
+
+```
+function (error, result) { //implementation }
+```
+
+`error <boolean>`: Indicates success or failure of the operation
+
+`result <object>`: A standardized client-side-ready object [result: payload](add later)
+
+--
+
+#### plz.edit.user(options, callback)
+
+Edits an existing user found by a `criteria` object with `options` and updates the user based on a 
+`update` object within `options`
+
+**options** `<object>`
+
+```
+{
+  criteria: {
+    // fields and values to match
+  },
+  update: {
+    // fields and values to update
+  }
+}
+```
+
+**callback** `<function>`
+
+```
+function (error, result) { //implementation }
+```
+
+`error <boolean>`: Indicates success or failure of the operation
+
+`result <object>`: A standardized client-side-ready object [result: status](add later)
+
+--
+
+#### plz.remove.user
+Finds and permanently removes a user from the database based on the criteria options
+
+**options** `<object>`
+
+```
+{
+  criteria: {
+    // fields and values to match against a user
+  }
+}
+```
+
+**callback** `<function>`
+
+```
+function (error, result) { //implementation }
+```
+
+`error <boolean>`: Indicates success or failure of the operation
+
+`result <object>`: A standardized client-side-ready object [result: status](add later)
+
+--
+#### plz.login.user
+#### plz.allow.user
+#### plz.restrict.user
+#### plz.prep.reset
+#### plz.send.reset
+#### plz.authorize.reset
+#### plz.complete.reset
+#### plz.send.activation
+#### plz.authorize.activation
+#### plz.complete.activation
 
 
 

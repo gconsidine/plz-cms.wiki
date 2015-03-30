@@ -4,14 +4,16 @@ The complete table of contents for **admin**'s API is listed below.  Alternative
 
 ### API documentation
 
-* [plz.create.user](#plzcreateuseroptions-callback)
-* [plz.read.user](#plzreaduseroptions-callback)
-* [plz.edit.user](#plzedituseroptions-callback)
-* [plz.remove.user](#plzremoveuseroptions-callback)
+* [plz.create.user](#plzcreateuser)
+* [plz.read.user](#plzreaduser)
+* [plz.edit.user](#plzedituser)
+* [plz.remove.user](#plzremoveuser)
 
 --
 
-#### plz.create.user(options, callback)
+#### plz.create.user
+
+`plz.create.user(options, callback)`
 
 Creates and stores a user in the database specified in the configuration.  [Required Fields](add later) can be added in the [plz-cms configuration](add later) for user creation.  Additional fields can also be passed without any configuration so long as the default required fields listed below are present. 
 
@@ -37,6 +39,8 @@ function (error, result) { //implementation }
 
 #### plz.get.user(options, callback)
 
+`plz.get.user(options, callback)`
+
 Gets users (or user) matching the criteria options.
 
 **options** `<object>`
@@ -61,6 +65,8 @@ function (error, result) { //implementation }
 --
 
 #### plz.edit.user(options, callback)
+
+`plz.edit.user(options, callback)`
 
 Edits an existing user found by a `criteria` object with `options` and updates the user based on a 
 `update` object within `options`
@@ -91,6 +97,9 @@ function (error, result) { //implementation }
 --
 
 #### plz.remove.user
+
+`plz.remove.user(options, callback)`
+
 Finds and permanently removes a user from the database based on the criteria options
 
 **options** `<object>`

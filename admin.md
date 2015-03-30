@@ -4,10 +4,10 @@ The complete table of contents for **admin**'s API is listed below.  Alternative
 
 ### API documentation
 
-* [plz.create.user](plz.create.user(options, callback)
-* [plz.read.user](plz.read.user(options, callback)
-* [plz.edit.user](plz.edit.user(options, callback)
-* [plz.remove.user](plz.remove.user(options, callback)
+* [plz.create.user](plz.create.user(options, callback))
+* [plz.read.user](plz.read.user(options, callback))
+* [plz.edit.user](plz.edit.user(options, callback))
+* [plz.remove.user](plz.remove.user(options, callback))
 
 --
 

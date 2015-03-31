@@ -6,6 +6,8 @@ The API is partially inspired by the readability of APIs for BDD libraries.  Con
 
 In putting everything together you have a readable (albeit silly) API.  Now you can tell your application to please get a user like, "`plz.get.user()`".  This has the other advantage (if the previous thing can even be considered a true advantage) of making the API searchable by verb category.  If you've ever wondered, "What can I `create` with this library?", since **plz-cms** has a limited set of verb categories, you'll be able to quickly discover that you can `create`, users, pages, posts, etc.
 
+### Heads Up
+
 This project is still in the very early stages of development.  Development is planned in vertical slices starting with Core, then Admin, then Author, and on down the list.  Realistically, it won't be very useful until Author, and the components that come before it, are complete.  This documentation is also a work in progress.
 
 ### Configuration

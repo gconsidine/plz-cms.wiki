@@ -8,6 +8,16 @@ The complete table of contents for **admin**'s API is listed below.  Alternative
 * [plz.read.user](#plzreaduser)
 * [plz.edit.user](#plzedituser)
 * [plz.remove.user](#plzremoveuser)
+* plz.login.user
+* plz.allow.user
+* plz.restrict.user
+* plz.prep.reset
+* plz.send.reset
+* plz.authorize.reset
+* plz.complete.reset
+* plz.send.activation
+* plz.authorize.activation
+* plz.complete.activation
 
 --
 

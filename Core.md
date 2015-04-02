@@ -2,8 +2,12 @@ Overview ...
 
 ### API
 
-* [callOne](#callone)
-* [callTwo](#calltwo)
+* plz.validate.email
+* plz.validate.match
+* plz.validate.complexity
+* plz.validate.number
+* plz.validate.string
+* plz.validate.typeAs
 
 - - -
 

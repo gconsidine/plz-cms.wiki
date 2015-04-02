@@ -33,7 +33,7 @@ This project is still in the very early stages of development.  Development is p
 
 ### Development
 
-* [Building](GettingStarted)
+* Building
 * Testing
 * Contributing
 * Style Guide

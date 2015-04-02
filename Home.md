@@ -18,27 +18,27 @@ This project is still in the very early stages of development.  Development is p
 
 * [Core](Core)
 * [Admin](Admin)
-* [Author](Author)
-* [Merchant](Merchant)
-* [Socialite](Socialite)
-* [Scout](Scout)
+* Author
+* Merchant
+* Socialite
+* Scout
 
 ### Guides
 
-* [Getting Started](GettingStarted)
+* Getting Started
 
 ### Examples
 
-* [Link to Example Project](link-to-example-project)
+* [Cockpit (sample-server)](https://github.com/gconsidine/cockpit)
 
 ### Development
 
 * [Building](GettingStarted)
-* [Testing](Testing)
-* [Contributing](Contributing)
-* [Style Guide](StyleGuide)
-* [Changelog](Changelog)
-* [Road Map](RoadMap)
+* Testing
+* Contributing
+* Style Guide
+* Changelog
+* Road Map
 
 ### License
 
